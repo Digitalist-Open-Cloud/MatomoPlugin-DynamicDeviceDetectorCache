@@ -4,6 +4,7 @@
 
 ### Changed
 
+- Requires Matomo 6 and PHP 8.1.
 - An entry is kept for one day by default, instead of five minutes. The five minutes that earlier versions wrote to the config file on install are removed on update; a lifetime set to another value is kept.
 - The cache holds plain values instead of a serialized object, so nothing from the cache is turned into an object.
 - Entries are not used after an update of the device detector, instead of after an update of Matomo.
