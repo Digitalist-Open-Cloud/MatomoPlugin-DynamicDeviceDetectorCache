@@ -1,0 +1,103 @@
+publiccodeYmlVersion: "0"
+
+name: "Dynamic Device Detector Cache"
+url: "https://github.com/Digitalist-Open-Cloud/MatomoPlugin-DynamicDeviceDetectorCache"
+platforms:
+  - web
+categories:
+  - data-analytics
+  - it-management
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "Makes tracking in Matomo faster by detecting each device, operating system, bot and browser once and answering from a cache after that."
+    longDescription: |
+      Matomo runs thousands of regular expressions for each tracking request to find out which
+      browser, device and operating system a user agent is. With this plugin the result is
+      kept in Matomo's cache the first time a user agent is seen, and read from there until it
+      expires. Nothing is learned from an access log and no command has to run: every user
+      agent is cached as it comes in.
+    features:
+      - "Caches the detection of each user agent"
+      - "Works with a Redis or Valkey cache shared by all web servers"
+      - "No access log and no scheduled command needed"
+      - "The time an entry is kept can be set"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - am
+    - ar
+    - be
+    - bg
+    - bs
+    - ca
+    - cs
+    - cy
+    - da
+    - de
+    - dv
+    - el
+    - en
+    - es-ar
+    - es
+    - et
+    - eu
+    - fa
+    - fi
+    - fr
+    - ga
+    - gl
+    - he
+    - hi
+    - hr
+    - hu
+    - hy
+    - id
+    - is
+    - it
+    - ja
+    - ka
+    - ko
+    - lb
+    - lt
+    - lv
+    - nb
+    - nl
+    - nn
+    - pl
+    - pt-br
+    - pt
+    - ro
+    - ru
+    - sk
+    - sl
+    - sq
+    - sr
+    - sv
+    - ta
+    - te
+    - th
+    - tl
+    - tr
+    - tzm
+    - uk
+    - ur
+    - vi
+    - zh-cn
+    - zh-tw
